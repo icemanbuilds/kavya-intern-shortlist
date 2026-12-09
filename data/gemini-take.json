@@ -1,0 +1,55 @@
+{
+  "by": "Gemini",
+  "applicants": {
+    "priyanshi": {
+      "archetype": "The Brand Operator",
+      "hook": "Already runs real brand reels and carousels, though her current job raises bandwidth and stipend questions.",
+      "interview_questions": [
+        "How many hours a week does your current role at TASCA Pet take, and does a 5k to 8k monthly part-time stipend work for you?",
+        "Walk me through how you planned and coordinated the cat creator collaboration for your Instagram samples, from brief to final edit.",
+        "Since you mentioned wanting to learn AI video generation beyond Google Flow, how would you pitch and draft a short English caption series for an unfamiliar client niche?"
+      ],
+      "test_task": "Create one 20-second vertical reel in CapCut or Premiere Pro and a 4-slide Canva carousel with English and Hindi caption options for a mock skincare client, within 45 minutes."
+    },
+    "akanksha": {
+      "archetype": "The Scrapbook Strategist",
+      "hook": "Sharpest visual taste and a bespoke portfolio, paired with bold questions about pay, leaves, and workload.",
+      "interview_questions": [
+        "With your BS-MS classes and exam seasons at South Asian University, how will you reliably hit 24-hour turnarounds during busy academic weeks?",
+        "You asked how many brands you would manage and when increments happen: what weekly output and monthly target inside the 5k to 8k range feels fair to you?",
+        "Your resume lists InShot and Canva alongside learning Final Cut Pro and After Effects: which tool do you actually rely on when a client needs a fast reel edit?"
+      ],
+      "test_task": "Design a 5-slide animated Canva carousel and write three hook-driven English captions for a mock boutique coffee client, keeping a clean scrapbook feel, in 45 minutes."
+    },
+    "upasna": {
+      "archetype": "The Startup Polymath",
+      "hook": "Strongest writer with wide AI fluency, yet she submitted zero visual samples and hops internships fast.",
+      "interview_questions": [
+        "You did not include sample links in your form: can you share three live graphics or reels you personally created at TripSynk, Onetappe, or InterviewKit.ai?",
+        "Your past work leans heavily toward LinkedIn and B2B startups: how would you adapt your tone and pacing for a playful consumer Instagram reel?",
+        "Several of your internships lasted two to three months: what made you move on, and what would keep you committed here for at least six months?"
+      ],
+      "test_task": "Turn a short B2C fitness client brief into a 4-slide Canva carousel, a 15-second CapCut reel using stock clips, and a bilingual English-Hindi caption, in 60 minutes."
+    },
+    "shambhavi": {
+      "archetype": "The Culture Strategist",
+      "hook": "Brings ScoopWhoop campaign instincts and modern AI picks, but lacks video skills and visual proof.",
+      "interview_questions": [
+        "You worked with ScoopWhoop and Boomm on campaigns and Reddit growth, yet attached no links: what specific posts or creatives did you design yourself?",
+        "This role requires regular reel editing alongside static design: how fast can you pick up CapCut and deliver a clean short-form edit?",
+        "How do you use tools like Nano Banana, Claude, and Gemini together in a real client workflow without making posts feel generic?"
+      ],
+      "test_task": "Design a meme-aware 5-slide Canva carousel for a mock fintech or youth brand, plus a 3-shot reel storyboard with AI-assisted copy, in 45 minutes."
+    },
+    "sanidhya": {
+      "archetype": "The Motion Tinkerer",
+      "hook": "Delivers sharp spec edits and audio discipline, though AI-polished answers and conflicting AI flags raise doubts.",
+      "interview_questions": [
+        "You listed ChatGPT, Gemini, Google Flow, and AI voiceover tools, yet answered No to learning new AI tools: why the contradiction?",
+        "Your application paragraph reads very polished while no resume was uploaded: what real client or college projects have you completed end to end?",
+        "Your Twine samples show strong motion openers, so how quickly can you also turn around everyday Canva carousels and simple talking-head reels?"
+      ],
+      "test_task": "Edit a 20-second product reel from raw clips with clean kinetic captions and balanced music, plus one matching Canva static post, in 60 minutes."
+    }
+  }
+}

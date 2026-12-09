@@ -1,0 +1,35 @@
+{
+  "by": "DeepSeek",
+  "top3": [
+    "priyanshi",
+    "akanksha",
+    "upasna"
+  ],
+  "applicants": {
+    "priyanshi": {
+      "rank": 1,
+      "agree": true,
+      "note": "Clear first on evidence: live brand reels and a carousel, though written English and availability alongside a current job stay unproven."
+    },
+    "akanksha": {
+      "rank": 2,
+      "agree": true,
+      "note": "Best taste and a tailored portfolio, but basic tools and an answer focused on leave, pay dates and increments raise retention questions."
+    },
+    "upasna": {
+      "rank": 3,
+      "agree": true,
+      "note": "Cleanest writer with real startup social experience and broad AI use, but no visual samples, so design and reels remain unproven."
+    },
+    "sanidhya": {
+      "rank": 4,
+      "agree": true,
+      "note": "Real edit samples and motion work put him above Shambhavi, but no resume and a contradictory AI answer mean test first."
+    },
+    "shambhavi": {
+      "rank": 5,
+      "agree": true,
+      "note": "ScoopWhoop and Instagram growth exposure is real, but design only, no video and no samples keep her out of the interview group."
+    }
+  }
+}

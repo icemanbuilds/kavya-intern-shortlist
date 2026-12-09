@@ -1,0 +1,275 @@
+{
+  "role": {
+    "title": "Social Media Intern",
+    "summary": "Paid, part-time, remote. Works with a freelancer who manages social media for clients across different niches. Designs carousels and static posts, edits reels, ideally records content and uses AI tools. Stipend 5k to 8k a month depending on hours, experience and capabilities. Must be based in India and comfortable in Hindi and English.",
+    "priorities": [
+      "Fit for multi-niche client social media work",
+      "Modern taste (current formats, trends)",
+      "Good written English",
+      "Skills: design + video",
+      "AI tools",
+      "Reliability and 24h turnaround"
+    ]
+  },
+  "applicants": [
+    {
+      "id": "priyanshi",
+      "name": "Priyanshi Ruparel",
+      "rank": 1,
+      "tier": "interview",
+      "location": "Rajkot, Gujarat",
+      "college": "RK University",
+      "degree": "MBA (Marketing & HR), 2026; BBA International Business, Marwadi University, 2023",
+      "tools": [
+        "Canva",
+        "CapCut",
+        "Premiere Pro"
+      ],
+      "can": [
+        "design",
+        "edit"
+      ],
+      "ai_tools": "Google flow",
+      "ai_willing": true,
+      "samples": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/reel/DgpjNrHRhCR/",
+          "label": "Reel"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/reel/DfClxojo3tn/",
+          "label": "Reel"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/DehYlkvn4Q1/",
+          "label": "Carousel"
+        }
+      ],
+      "resume": {
+        "title": "Priyanshi_Ruparel_CV.pdf",
+        "drive": "https://drive.google.com/file/d/1PkfVxPlhKtcAqBaIphM_h7KcPjhcBec8/view"
+      },
+      "about": "I'd like to be a part of this specifically as I would love to learn more about AI video generation.",
+      "resume_summary": "Marketing & Social Media Manager at TASCA Pet (Oct 2026 to present): content strategy, shoots and edits reels, static posts and carousels, Amazon infographics, influencer campaigns. Earlier: Social Media Manager at Lok Bisht (Jan to Jun 2023), back office at Prime Agro (2023 to 2024). Languages: Gujarati, Hindi, English.",
+      "strengths": [
+        "Already doing this exact job for a real brand",
+        "Samples are live brand collab posts with a cat creator: playful, current content",
+        "Three social media roles, plus influencer coordination",
+        "Wants to learn AI video"
+      ],
+      "risks": [
+        "Has a current job: confirm part-time hours and whether 5k to 8k works",
+        "Short written answer, so English depth is not yet shown"
+      ],
+      "verdict": "Closest fit. Real brand work in the formats you need.",
+      "scores": {
+        "fit": 5,
+        "taste": 4,
+        "english": 3,
+        "skills": 4,
+        "ai": 3,
+        "reliability": 4
+      }
+    },
+    {
+      "id": "akanksha",
+      "name": "Akanksha Sinha",
+      "rank": 2,
+      "tier": "interview",
+      "location": "New Delhi",
+      "college": "South Asian University",
+      "degree": "Integrated BS-MS (started Aug 2025)",
+      "tools": [
+        "Canva",
+        "CapCut",
+        "DaVinci Resolve"
+      ],
+      "can": [
+        "design",
+        "edit",
+        "record"
+      ],
+      "ai_tools": "not tools specifically but use AI frequently to generate things or any purpose",
+      "ai_willing": true,
+      "samples": [
+        {
+          "type": "canva",
+          "url": "https://canva.link/t1cheha6a6wp22v",
+          "label": "Portfolio made for this role (9 pages)"
+        }
+      ],
+      "resume": {
+        "title": "ak-cv.pdf",
+        "drive": "https://drive.google.com/file/d/1Kat-B99WV0aH5cUaTGxRsDxulMtWUXTQ/view"
+      },
+      "about": "What are the leave days?\nWhen is the salary credited?\nHow many brands am I expected to take over?\nCan I expect a salary increment? If yes then when or how?\nRest, about me- I'm a highly motivated person and serious about my work but also look for a job where two-way conversation is smooth. Rest I'm great with the arrangement mentioned! Looking forward to connect further!",
+      "resume_summary": "BS-MS student, score 7.1. Video editing (InShot; learning Final Cut Pro and After Effects), photo editing, content creation, creative writing, proofreading, Canva. Fluent English, public speaking.",
+      "strengths": [
+        "Built an animated scrapbook-style portfolio titled 'Social Media Intern' for this application",
+        "Most current visual taste of the group",
+        "Can design, edit and record on camera",
+        "Sharp, practical questions about leave, pay date, brand load and increments"
+      ],
+      "risks": [
+        "Tools are basic (InShot, Canva, DaVinci)",
+        "First-year student: check exam-season availability"
+      ],
+      "verdict": "Most modern taste with strong English. Wants a two-way working relationship.",
+      "scores": {
+        "fit": 4,
+        "taste": 5,
+        "english": 4,
+        "skills": 3,
+        "ai": 3,
+        "reliability": 4
+      }
+    },
+    {
+      "id": "upasna",
+      "name": "Upasna Madaan",
+      "rank": 3,
+      "tier": "interview",
+      "location": "Jaipur",
+      "college": "Manipal University Jaipur",
+      "degree": "BTech ECE (2nd year, expected 2029)",
+      "tools": [
+        "Canva",
+        "CapCut"
+      ],
+      "can": [
+        "design",
+        "edit",
+        "record"
+      ],
+      "ai_tools": "claude, chatgpt, gemini, notebookLM",
+      "ai_willing": true,
+      "samples": [],
+      "resume": {
+        "title": "Upasna_Madaan_Resume.pdf",
+        "drive": "https://drive.google.com/file/d/1YYhVHO3OtTcl5_U0tlv9Q7NUMu_2hJvJ/view"
+      },
+      "about": "I'm a quick learner with prior experience in social media management, LinkedIn growth, marketing and operations. I'm eager to learn new skills, adapt quickly and contribute positively to the team. I take responsibility for my work, communicate well and am willing to put in consistent effort to deliver good results.\n\nI'd love to know more about the day-to-day responsibilities, working hours and expectations from the intern.",
+      "resume_summary": "Founders Office Intern at TripSynk (ran social, posts and captions), Graphic Designer at Onetappe (graphics plus LinkedIn), Operations at movEAZY (LinkedIn case-study content), Web Dev at InterviewKit.ai (ran LinkedIn end to end), Research Intern at IIT Kanpur language lab. IBM AI Fundamentals.",
+      "strengths": [
+        "Cleanest written English of the group",
+        "Ran social for three startups",
+        "Broad AI tool use (Claude, ChatGPT, Gemini, NotebookLM)",
+        "Can design, edit and record"
+      ],
+      "risks": [
+        "No work sample links",
+        "Mostly LinkedIn/B2B rather than Instagram reels",
+        "Has changed internships every 2 to 3 months"
+      ],
+      "verdict": "Best writer. Ask for actual posts she made.",
+      "scores": {
+        "fit": 4,
+        "taste": 3,
+        "english": 5,
+        "skills": 3,
+        "ai": 4,
+        "reliability": 3
+      }
+    },
+    {
+      "id": "shambhavi",
+      "name": "Shambhavi Chaturvedi",
+      "rank": 4,
+      "tier": "maybe",
+      "location": "Greater Noida",
+      "college": "Gautam Buddha University",
+      "degree": "BTech CSE (2024 to 2028), 8.22 CGPA",
+      "tools": [
+        "Canva"
+      ],
+      "can": [
+        "design"
+      ],
+      "ai_tools": "Claude Nano Banana Gemini",
+      "ai_willing": true,
+      "samples": [],
+      "resume": {
+        "title": "Shambhavi-2.pdf",
+        "drive": "https://drive.google.com/file/d/1hs-teJendPyZphqgYoCQx8UoCnh7QGhK/view"
+      },
+      "about": "I have experience working in both creative and technical environments. I previously interned at RA Labs x ScoopWhoop as a Campaign Strategist, where I worked with the creative team on social media content and campaign strategies.\n\nI also completed an internship at Boomm, a fintech startup, where I worked on backend support, data analysis, content performance insights, and social media growth across platforms like Instagram and Reddit.",
+      "resume_summary": "Boomm intern (Dec 2025 to Aug 2026): backend support, content insights, Instagram and Reddit growth. RA Labs x ScoopWhoop campaign strategist intern (Jul to Dec 2025). Graphic design team at GDG on Campus GBU, UI-UX at AWS Student Builder Group.",
+      "strengths": [
+        "ScoopWhoop creative team: meme-culture, youth brand experience",
+        "Instagram and Reddit growth work",
+        "Modern AI picks (Nano Banana, Claude)"
+      ],
+      "risks": [
+        "Design only, no video editing",
+        "No sample links",
+        "Resume is rough"
+      ],
+      "verdict": "Good brand exposure. Needs to show design samples and learn video.",
+      "scores": {
+        "fit": 3,
+        "taste": 4,
+        "english": 4,
+        "skills": 2,
+        "ai": 4,
+        "reliability": 3
+      }
+    },
+    {
+      "id": "sanidhya",
+      "name": "Sanidhya Mehta",
+      "rank": 5,
+      "tier": "test",
+      "location": "Himachal Pradesh",
+      "college": "Himachal Pradesh University",
+      "degree": "BA (2nd year)",
+      "tools": [
+        "Canva",
+        "CapCut",
+        "After Effects"
+      ],
+      "can": [
+        "design",
+        "edit"
+      ],
+      "ai_tools": "ChatGPT and Gemini for scripting and refining ideas; Google Flow for generating visuals and short video shots; AI voiceover and caption tools for video production.",
+      "ai_willing": false,
+      "samples": [
+        {
+          "type": "twine",
+          "url": "https://www.twine.net/user1856600/c228i10/price-tag-trap-short-form-product-edit",
+          "label": "Price Tag Trap: 16s product edit"
+        },
+        {
+          "type": "twine",
+          "url": "https://www.twine.net/user1856600/c227hh0/spotify-wrapped-youtube-documentary-opener",
+          "label": "Spotify Wrapped: 31s motion opener"
+        }
+      ],
+      "resume": null,
+      "about": "I'm a B.A. student based in India and I'm getting started with freelance editing. I edit Reels and YouTube videos in CapCut and design thumbnails, carousels and static posts in Canva. I like making captions easy to follow and keeping music and effects from competing with the voice. I'm happy to revise based on feedback. Could you share the monthly stipend and typical weekly workload?",
+      "resume_summary": "No resume uploaded.",
+      "strengths": [
+        "Spec edits with motion graphics and sound design",
+        "Thinks about caption readability and audio mix",
+        "Uses AI across scripting, visuals and voiceover"
+      ],
+      "risks": [
+        "Answered No to learning AI tools while listing many AI tools",
+        "Answers read AI-polished",
+        "No resume"
+      ],
+      "verdict": "Strongest editing of the five. Give a test task to confirm.",
+      "scores": {
+        "fit": 3,
+        "taste": 4,
+        "english": 4,
+        "skills": 4,
+        "ai": 3,
+        "reliability": 2
+      }
+    }
+  ]
+}

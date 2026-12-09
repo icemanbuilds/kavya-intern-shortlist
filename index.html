@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casting Board: Social Media Intern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-left">
+    <p class="kicker">Casting Board · Social Media Intern</p>
+    <h1>Who joins the desk?</h1>
+    <p class="lede" id="lede"></p>
+  </div>
+  <nav class="views" role="tablist" aria-label="Views">
+    <button role="tab" data-view="board" aria-selected="true">Board</button>
+    <button role="tab" data-view="profile">Profile</button>
+    <button role="tab" data-view="compare">Compare <span id="cmpCount" class="pill">0</span></button>
+  </nav>
+</header>
+
+<section class="controls" id="controls">
+  <div class="weights">
+    <div class="weights-head">
+      <h2>What matters most</h2>
+      <p>Drag to reweight. The board re-ranks live.</p>
+      <button class="ghost small" id="resetWeights">Reset</button>
+    </div>
+    <div class="weight-grid" id="weightGrid"></div>
+  </div>
+  <div class="filters">
+    <h2>Show</h2>
+    <div class="chips" id="tierChips"></div>
+    <div class="io">
+      <button class="ghost small" id="exportBtn">Export my notes</button>
+      <label class="ghost small file">Import<input type="file" id="importFile" accept="application/json" hidden></label>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section id="view-board" class="view active"><div class="board" id="board"></div></section>
+  <section id="view-profile" class="view">
+    <div class="profile-wrap">
+      <aside class="rail" id="rail" aria-label="Applicants"></aside>
+      <article class="profile" id="profile"></article>
+    </div>
+  </section>
+  <section id="view-compare" class="view"><div id="compare"></div></section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/bundle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

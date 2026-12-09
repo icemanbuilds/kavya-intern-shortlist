@@ -1,0 +1,102 @@
+{
+  "priyanshi": {
+    "items": [
+      {
+        "url": "https://www.instagram.com/reel/DgpjNrHRhCR/",
+        "kind": "reel",
+        "title": "Reel by Mushki (@mushki.themeow)",
+        "caption": "Happy birthday to me! #cats #kitten #cat #kittenlovers #kittens",
+        "account": "@mushki.themeow",
+        "stats": {
+          "likes": 145,
+          "comments": 19,
+          "plays": 1711
+        },
+        "date": "2026-12-07",
+        "image": "assets/media/priyanshi/reel-birthday.jpg",
+        "strip": "assets/media/priyanshi/reel-birthday-strip.jpg"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfClxojo3tn/",
+        "kind": "reel",
+        "title": "Reel by TASCA (@tasca.pet)",
+        "caption": "TASCA's management team, if management meant dancing around and looking cute. Mushki took over marketing. Gangnam Style was a team meeting. #petcare #petparentsindia #indiancat #cats #kitten",
+        "account": "@tasca.pet",
+        "stats": {
+          "likes": 68,
+          "comments": 22,
+          "plays": 1202
+        },
+        "date": "2026-10-28",
+        "image": "assets/media/priyanshi/reel-tasca.jpg",
+        "strip": "assets/media/priyanshi/reel-tasca-strip.jpg"
+      },
+      {
+        "url": "https://www.instagram.com/p/DehYlkvn4Q1/",
+        "kind": "post",
+        "title": "Post by Mushki (@mushki.themeow)",
+        "caption": "Spider-Man has officially been replaced by Spider-Cat. TASCA said automated feeding, Mushki heard superhero recruitment. #indiancats #cats #kitten",
+        "account": "@mushki.themeow",
+        "stats": {
+          "likes": 79,
+          "comments": 25,
+          "slides": 4
+        },
+        "date": "2026-10-15",
+        "image": null,
+        "strip": null
+      }
+    ],
+    "notes": [
+      "Post DehYlkvn4Q1: carousel, no image obtained (scrape returned text only)",
+      "Reel images are first frames from yt-dlp downloads (clips kept in %TEMP%\\kavya_clips)"
+    ]
+  },
+  "akanksha": {
+    "items": [
+      {
+        "url": "https://canva.link/t1cheha6a6wp22v",
+        "kind": "canva",
+        "title": "Yellow and Blue Scrapbook Graphic Design Creative Portfolio Presentation",
+        "caption": "Social Media intern portfolio by Akanksha Sinha: student in STEM, Canva visuals and video editing, scrapbook/ripped-paper style. Animated presentation.",
+        "account": "Akanksha",
+        "stats": {},
+        "date": null,
+        "image": "assets/media/akanksha/portfolio.jpg",
+        "strip": null
+      }
+    ],
+    "notes": [
+      "Only cover page captured; per-page screenshots not attempted (viewer shows page 1); contact details on page deliberately omitted"
+    ]
+  },
+  "sanidhya": {
+    "items": [
+      {
+        "url": "https://www.twine.net/user1856600/c228i10/price-tag-trap-short-form-product-edit",
+        "kind": "twine",
+        "title": "Price Tag Trap | Short-Form Product Edit",
+        "caption": "A 16-second vertical spec edit: how can the 80 rupee snack pack be a better deal than the 60 rupee one? Timed pop sounds, readable captions, animated price-per-100-gram graphics. Role: video editing, motion graphics, sound design.",
+        "account": "Sani Here (Twine, Video Editor)",
+        "stats": {},
+        "date": "2026-12-09",
+        "image": "assets/media/sanidhya/price-tag-trap.jpg",
+        "strip": "assets/media/sanidhya/price-tag-trap-strip.jpg"
+      },
+      {
+        "url": "https://www.twine.net/user1856600/c227hh0/spotify-wrapped-youtube-documentary-opener",
+        "kind": "twine",
+        "title": "Spotify Wrapped | YouTube Documentary Opener",
+        "caption": "A 30-second opening from a self-directed business explainer about Spotify Wrapped. Shows opening hooks, visual pacing, simple motion graphics. Role: video editor. 16:9.",
+        "account": "Sani Here (Twine, Video Editor)",
+        "stats": {},
+        "date": "2026-12-08",
+        "image": "assets/media/sanidhya/spotify-wrapped.jpg",
+        "strip": "assets/media/sanidhya/spotify-wrapped-strip.jpg"
+      }
+    ],
+    "notes": [
+      "Dates approximate (page says published 7 and 15 hours ago)"
+    ]
+  }
+}
