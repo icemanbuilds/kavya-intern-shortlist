@@ -334,6 +334,54 @@
         "ai": 4,
         "reliability": 3
       }
+    },
+    {
+      "id": "abhiruchi",
+      "name": "Abhiruchi Kumari",
+      "rank": 7,
+      "tier": "test",
+      "location": "Bengaluru, Karnataka",
+      "college": "Presidency College, Bengaluru",
+      "degree": "BCA (2nd year)",
+      "tools": [
+        "Canva",
+        "CapCut",
+        "DaVinci Resolve"
+      ],
+      "can": [
+        "design",
+        "edit"
+      ],
+      "ai_tools": "ChatGPT, Claude, Gemini, Canva AI, Lovable, Framer AI, Wix AI, Google Flow, Hailuo AI, HeyGen, PixVerse",
+      "ai_willing": true,
+      "samples": [],
+      "resume": {
+        "title": "Abhiruchi_Kumari_Resume.pdf",
+        "drive": "https://drive.google.com/file/d/1ZRUt5R3zKs3juBpVsn-ZFgH8epBezSv9/view"
+      },
+      "about": "I'm currently a BCA student and still exploring different areas of design and content creation. I enjoy learning new things, working on creative ideas and trying out different projects. I'm open to feedback and always willing to improve. I'd love to know more about the role, what kind of tasks I'll be working on, and what the overall learning experience would look like. Looking forward to hearing from you!",
+      "resume_summary": "Second-year BCA student focused on web design and AI-built sites. Concept websites: ReachUp (digital media agency, Wix and Framer), ELAN SKIN (skincare brand, Lovable), Tadka Company (pickle brand) and a personal portfolio in HTML and CSS. Says she also made Instagram post ideas, carousels and promotional content for Tadka Company. Canva at a basic level. Hindi and English. Available 3 to 4 hours a day.",
+      "strengths": [
+        "Widest AI tool range in the pool, including AI video (Google Flow, Hailuo, HeyGen, PixVerse)",
+        "Builds brand concepts end to end: skincare, food and agency sites",
+        "Clear, friendly English and good questions about the role",
+        "Lists DaVinci Resolve alongside Canva and CapCut"
+      ],
+      "risks": [
+        "No social media samples linked, only described",
+        "Resume leans toward web design and frontend more than content",
+        "Canva listed as basic",
+        "Only 3 to 4 hours a day while studying"
+      ],
+      "verdict": "Interesting AI-first creative with brand sense. No social samples yet, so give a test task before deciding.",
+      "scores": {
+        "fit": 3,
+        "taste": 3,
+        "english": 4,
+        "skills": 2,
+        "ai": 5,
+        "reliability": 3
+      }
     }
   ]
 }

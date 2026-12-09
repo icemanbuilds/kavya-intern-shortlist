@@ -335,6 +335,54 @@ window.SHORTLIST = {
      "ai": 4,
      "reliability": 3
     }
+   },
+   {
+    "id": "abhiruchi",
+    "name": "Abhiruchi Kumari",
+    "rank": 7,
+    "tier": "test",
+    "location": "Bengaluru, Karnataka",
+    "college": "Presidency College, Bengaluru",
+    "degree": "BCA (2nd year)",
+    "tools": [
+     "Canva",
+     "CapCut",
+     "DaVinci Resolve"
+    ],
+    "can": [
+     "design",
+     "edit"
+    ],
+    "ai_tools": "ChatGPT, Claude, Gemini, Canva AI, Lovable, Framer AI, Wix AI, Google Flow, Hailuo AI, HeyGen, PixVerse",
+    "ai_willing": true,
+    "samples": [],
+    "resume": {
+     "title": "Abhiruchi_Kumari_Resume.pdf",
+     "drive": "https://drive.google.com/file/d/1ZRUt5R3zKs3juBpVsn-ZFgH8epBezSv9/view"
+    },
+    "about": "I'm currently a BCA student and still exploring different areas of design and content creation. I enjoy learning new things, working on creative ideas and trying out different projects. I'm open to feedback and always willing to improve. I'd love to know more about the role, what kind of tasks I'll be working on, and what the overall learning experience would look like. Looking forward to hearing from you!",
+    "resume_summary": "Second-year BCA student focused on web design and AI-built sites. Concept websites: ReachUp (digital media agency, Wix and Framer), ELAN SKIN (skincare brand, Lovable), Tadka Company (pickle brand) and a personal portfolio in HTML and CSS. Says she also made Instagram post ideas, carousels and promotional content for Tadka Company. Canva at a basic level. Hindi and English. Available 3 to 4 hours a day.",
+    "strengths": [
+     "Widest AI tool range in the pool, including AI video (Google Flow, Hailuo, HeyGen, PixVerse)",
+     "Builds brand concepts end to end: skincare, food and agency sites",
+     "Clear, friendly English and good questions about the role",
+     "Lists DaVinci Resolve alongside Canva and CapCut"
+    ],
+    "risks": [
+     "No social media samples linked, only described",
+     "Resume leans toward web design and frontend more than content",
+     "Canva listed as basic",
+     "Only 3 to 4 hours a day while studying"
+    ],
+    "verdict": "Interesting AI-first creative with brand sense. No social samples yet, so give a test task before deciding.",
+    "scores": {
+     "fit": 3,
+     "taste": 3,
+     "english": 4,
+     "skills": 2,
+     "ai": 5,
+     "reliability": 3
+    }
    }
   ]
  },
@@ -400,6 +448,16 @@ window.SHORTLIST = {
      "Your written application answer felt very formal and general, while client feeds need distinct voices. How did you shift tone between beauty or skincare UGC and your posters for Thousand Bakery, and how do you handle 24-hour turnarounds across multiple clients?"
     ],
     "test_task": "Complete a 45 to 60 minute paid sprint across two contrasting client niches, a neighborhood bakery and a D2C skincare brand: (1) record on camera and edit in CapCut one 15 to 20 second vertical reel for the skincare brand in English or Hindi with clear captions and one AI-generated visual or clip from Kling AI or Gemini; and (2) design a 3-slide Canva carousel for the bakery with short, natural English post copy written in your own voice without generic filler."
+   },
+   "abhiruchi": {
+    "archetype": "The AI Brand Builder",
+    "hook": "Widest AI video toolkit in the pool, yet zero social samples and only basic Canva skills.",
+    "interview_questions": [
+     "You mentioned creating Instagram post ideas, carousels, and promotional content for Tadka Company, and you listed CapCut and DaVinci Resolve. Can you walk us through those posts and one video edit you cut yourself?",
+     "You listed AI video tools like Google Flow, Hailuo AI, HeyGen, and PixVerse. Which ones have you used on an actual project versus just tried out, and are you comfortable recording yourself or voiceovers on camera if a client needs it?",
+     "As a second-year BCA student available 3 to 4 hours a day, how will you fit a 24-hour turnaround around classes and exams when two client niches need edits on the same day?"
+    ],
+    "test_task": "Paid 45 to 60 minute test across two client niches (skincare and packaged food): design one 4-slide Instagram carousel in Canva for a skincare product, and edit one 15-second vertical Reel in CapCut or DaVinci Resolve for a food brand using AI-generated or stock clips (for example via Google Flow or PixVerse) with clean captions and balanced audio."
    }
   }
  },
@@ -440,6 +498,11 @@ window.SHORTLIST = {
     "rank": 1,
     "agree": false,
     "note": "Only applicant already recording on-camera brand UGC and editing it with AI video tools, so she best fits the widened video-creating role."
+   },
+   "abhiruchi": {
+    "rank": 7,
+    "agree": true,
+    "note": "Her AI range is the widest, but with no social samples, only basic Canva and web-led work, she fits this design and Reels role last."
    }
   }
  },
@@ -575,5 +638,5 @@ window.SHORTLIST = {
    ]
   }
  },
- "builtAt": "2026-12-09T14:28:01.118Z"
+ "builtAt": "2026-12-09T14:46:02.515Z"
 };
