@@ -50,6 +50,16 @@
         "Your Twine samples show strong motion openers, so how quickly can you also turn around everyday Canva carousels and simple talking-head reels?"
       ],
       "test_task": "Edit a 20-second product reel from raw clips with clean kinetic captions and balanced music, plus one matching Canva static post, in 60 minutes."
+    },
+    "ayushi": {
+      "archetype": "The Trilingual UGC Creator",
+      "hook": "She already records trilingual brand UGC, but her Rs 2,000 video rate could clash with this stipend.",
+      "interview_questions": [
+        "Your freelance rate card lists Rs 2,000 per UGC video, while this part-time role pays Rs 5,000 to 8,000 a month across recording, editing, and design. Why does this setup work for you right now, and could your drop-year plans change your availability?",
+        "At TechRelieve you wrote image and video prompts and you list Kling AI, ChatGPT, and Gemini, while editing only in CapCut and Canva. Walk us through one real project from prompt to final export, and tell us what you struggle to pull off without Premiere Pro or DaVinci.",
+        "Your written application answer felt very formal and general, while client feeds need distinct voices. How did you shift tone between beauty or skincare UGC and your posters for Thousand Bakery, and how do you handle 24-hour turnarounds across multiple clients?"
+      ],
+      "test_task": "Complete a 45 to 60 minute paid sprint across two contrasting client niches, a neighborhood bakery and a D2C skincare brand: (1) record on camera and edit in CapCut one 15 to 20 second vertical reel for the skincare brand in English or Hindi with clear captions and one AI-generated visual or clip from Kling AI or Gemini; and (2) design a 3-slide Canva carousel for the bakery with short, natural English post copy written in your own voice without generic filler."
     }
   }
 }

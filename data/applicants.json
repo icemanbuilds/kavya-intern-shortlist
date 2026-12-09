@@ -130,7 +130,7 @@
     {
       "id": "upasna",
       "name": "Upasna Madaan",
-      "rank": 3,
+      "rank": 4,
       "tier": "interview",
       "location": "Jaipur",
       "college": "Manipal University Jaipur",
@@ -177,7 +177,7 @@
     {
       "id": "shambhavi",
       "name": "Shambhavi Chaturvedi",
-      "rank": 4,
+      "rank": 5,
       "tier": "maybe",
       "location": "Greater Noida",
       "college": "Gautam Buddha University",
@@ -220,7 +220,7 @@
     {
       "id": "sanidhya",
       "name": "Sanidhya Mehta",
-      "rank": 5,
+      "rank": 6,
       "tier": "test",
       "location": "Himachal Pradesh",
       "college": "Himachal Pradesh University",
@@ -261,7 +261,7 @@
         "Answers read AI-polished",
         "No resume"
       ],
-      "verdict": "Strongest editing of the five. Give a test task to confirm.",
+      "verdict": "Strongest editing of the shortlist. Give a test task to confirm.",
       "scores": {
         "fit": 3,
         "taste": 4,
@@ -269,6 +269,70 @@
         "skills": 4,
         "ai": 3,
         "reliability": 2
+      }
+    },
+    {
+      "id": "ayushi",
+      "name": "Ayushi Saini",
+      "rank": 3,
+      "tier": "interview",
+      "location": "Saharanpur, Uttar Pradesh",
+      "college": "Taking a drop year, freelancing",
+      "degree": "12th passed (CBSE, science)",
+      "tools": [
+        "Canva",
+        "CapCut"
+      ],
+      "can": [
+        "design",
+        "edit",
+        "record"
+      ],
+      "ai_tools": "ChatGPT, Gemini, Kling AI",
+      "ai_willing": true,
+      "samples": [
+        {
+          "type": "drive",
+          "url": "https://drive.google.com/drive/folders/190BmzGPXSc3-dW52rk7n3TCL9kAetq8a",
+          "label": "Collaborations folder: brand UGC videos"
+        },
+        {
+          "type": "drive",
+          "url": "https://drive.google.com/file/d/1qomBMbjerKuB3BBS8A9Ili9NmKV1z_dR/view",
+          "label": "Creator portfolio PDF"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/minnie_.c0re/",
+          "label": "Instagram @minnie_.c0re (about 1.2K followers)"
+        }
+      ],
+      "resume": {
+        "title": "Ayushi_Saini_Resume.pdf",
+        "drive": "https://drive.google.com/file/d/1lmvY4_AqkInnEoq-Oezlvih7JHw7Olsj/view"
+      },
+      "about": "I'm a detail-oriented and creative individual with experience in digital content creation, digital marketing, graphic design and online content management. I'm comfortable using digital tools, organizing files, handling information, updating spreadsheets and learning new workflows quickly. I have my own laptop, tablet and a stable internet connection. I'm reliable, quick to learn and can manage tasks independently while maintaining accuracy and consistency. I'm genuinely interested in this opportunity and would love to contribute to your team.",
+      "resume_summary": "Freelance content and UGC creator since February 2026: concepts, scripts, product demos and on-camera videos for brand collaborations, shot and edited in CapCut with AI-assisted workflows. Digital marketing executive and prompt engineer at TechRelieve (2025 to 2026), writing image and video prompts. Designed posters and social creatives for Thousand Bakery (June to August 2026). Presents in English, Hindi and Bengali.",
+      "strengths": [
+        "Already records, presents and edits brand UGC on camera",
+        "Real brand collaborations in beauty, food, skincare and lifestyle",
+        "Presents in English, Hindi and Bengali",
+        "Hands-on with AI video and image prompts (Kling, ChatGPT, Gemini)"
+      ],
+      "risks": [
+        "Freelance rate card (Rs 2,000 per UGC video) may make Rs 5 to 8k feel low",
+        "No Premiere Pro or DaVinci, only CapCut and Canva",
+        "Generic, CV-style \"anything else\" answer",
+        "No degree yet, taking a drop year"
+      ],
+      "verdict": "Best fit for the video creating and recording side. Interview and confirm she is happy with the stipend.",
+      "scores": {
+        "fit": 5,
+        "taste": 4,
+        "english": 4,
+        "skills": 3,
+        "ai": 4,
+        "reliability": 3
       }
     }
   ]

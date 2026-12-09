@@ -98,5 +98,34 @@
     "notes": [
       "Dates approximate (page says published 7 and 15 hours ago)"
     ]
+  },
+  "ayushi": {
+    "items": [
+      {
+        "url": "https://drive.google.com/file/d/1EGUNSIXESNfynOs4MzVJHY_K1UaUh-ZM/view",
+        "kind": "drive",
+        "title": "Kixy | Talking-head UGC ad",
+        "caption": "A 34-second vertical ad for an AI shorts tool. She presents to camera with word-by-word captions and cuts to screen recordings of the product. Script, shoot and edit by her.",
+        "account": "Ayushi Saini (Collaborations folder)",
+        "stats": {},
+        "date": "2026-11-21",
+        "image": "assets/media/ayushi/kixy-talking-head.jpg",
+        "strip": "assets/media/ayushi/kixy-talking-head-strip.jpg"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1V5YzL2PdnGHl8tflbbcoyZessvM-kgdZ/view",
+        "kind": "drive",
+        "title": "Tumbler | Product demo reel",
+        "caption": "A 21-second product reel: aesthetic close-ups, feature callouts in text, a short on-camera section and a comment-for-link ending.",
+        "account": "Ayushi Saini (Collaborations folder)",
+        "stats": {},
+        "date": "2026-11-25",
+        "image": "assets/media/ayushi/tumbler-product.jpg",
+        "strip": "assets/media/ayushi/tumbler-product-strip.jpg"
+      }
+    ],
+    "notes": [
+      "Frames taken from the videos in her shared Drive folder"
+    ]
   }
 }

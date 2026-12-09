@@ -131,7 +131,7 @@ window.SHORTLIST = {
    {
     "id": "upasna",
     "name": "Upasna Madaan",
-    "rank": 3,
+    "rank": 4,
     "tier": "interview",
     "location": "Jaipur",
     "college": "Manipal University Jaipur",
@@ -178,7 +178,7 @@ window.SHORTLIST = {
    {
     "id": "shambhavi",
     "name": "Shambhavi Chaturvedi",
-    "rank": 4,
+    "rank": 5,
     "tier": "maybe",
     "location": "Greater Noida",
     "college": "Gautam Buddha University",
@@ -221,7 +221,7 @@ window.SHORTLIST = {
    {
     "id": "sanidhya",
     "name": "Sanidhya Mehta",
-    "rank": 5,
+    "rank": 6,
     "tier": "test",
     "location": "Himachal Pradesh",
     "college": "Himachal Pradesh University",
@@ -262,7 +262,7 @@ window.SHORTLIST = {
      "Answers read AI-polished",
      "No resume"
     ],
-    "verdict": "Strongest editing of the five. Give a test task to confirm.",
+    "verdict": "Strongest editing of the shortlist. Give a test task to confirm.",
     "scores": {
      "fit": 3,
      "taste": 4,
@@ -270,6 +270,70 @@ window.SHORTLIST = {
      "skills": 4,
      "ai": 3,
      "reliability": 2
+    }
+   },
+   {
+    "id": "ayushi",
+    "name": "Ayushi Saini",
+    "rank": 3,
+    "tier": "interview",
+    "location": "Saharanpur, Uttar Pradesh",
+    "college": "Taking a drop year, freelancing",
+    "degree": "12th passed (CBSE, science)",
+    "tools": [
+     "Canva",
+     "CapCut"
+    ],
+    "can": [
+     "design",
+     "edit",
+     "record"
+    ],
+    "ai_tools": "ChatGPT, Gemini, Kling AI",
+    "ai_willing": true,
+    "samples": [
+     {
+      "type": "drive",
+      "url": "https://drive.google.com/drive/folders/190BmzGPXSc3-dW52rk7n3TCL9kAetq8a",
+      "label": "Collaborations folder: brand UGC videos"
+     },
+     {
+      "type": "drive",
+      "url": "https://drive.google.com/file/d/1qomBMbjerKuB3BBS8A9Ili9NmKV1z_dR/view",
+      "label": "Creator portfolio PDF"
+     },
+     {
+      "type": "instagram",
+      "url": "https://www.instagram.com/minnie_.c0re/",
+      "label": "Instagram @minnie_.c0re (about 1.2K followers)"
+     }
+    ],
+    "resume": {
+     "title": "Ayushi_Saini_Resume.pdf",
+     "drive": "https://drive.google.com/file/d/1lmvY4_AqkInnEoq-Oezlvih7JHw7Olsj/view"
+    },
+    "about": "I'm a detail-oriented and creative individual with experience in digital content creation, digital marketing, graphic design and online content management. I'm comfortable using digital tools, organizing files, handling information, updating spreadsheets and learning new workflows quickly. I have my own laptop, tablet and a stable internet connection. I'm reliable, quick to learn and can manage tasks independently while maintaining accuracy and consistency. I'm genuinely interested in this opportunity and would love to contribute to your team.",
+    "resume_summary": "Freelance content and UGC creator since February 2026: concepts, scripts, product demos and on-camera videos for brand collaborations, shot and edited in CapCut with AI-assisted workflows. Digital marketing executive and prompt engineer at TechRelieve (2025 to 2026), writing image and video prompts. Designed posters and social creatives for Thousand Bakery (June to August 2026). Presents in English, Hindi and Bengali.",
+    "strengths": [
+     "Already records, presents and edits brand UGC on camera",
+     "Real brand collaborations in beauty, food, skincare and lifestyle",
+     "Presents in English, Hindi and Bengali",
+     "Hands-on with AI video and image prompts (Kling, ChatGPT, Gemini)"
+    ],
+    "risks": [
+     "Freelance rate card (Rs 2,000 per UGC video) may make Rs 5 to 8k feel low",
+     "No Premiere Pro or DaVinci, only CapCut and Canva",
+     "Generic, CV-style \"anything else\" answer",
+     "No degree yet, taking a drop year"
+    ],
+    "verdict": "Best fit for the video creating and recording side. Interview and confirm she is happy with the stipend.",
+    "scores": {
+     "fit": 5,
+     "taste": 4,
+     "english": 4,
+     "skills": 3,
+     "ai": 4,
+     "reliability": 3
     }
    }
   ]
@@ -326,6 +390,16 @@ window.SHORTLIST = {
      "Your Twine samples show strong motion openers, so how quickly can you also turn around everyday Canva carousels and simple talking-head reels?"
     ],
     "test_task": "Edit a 20-second product reel from raw clips with clean kinetic captions and balanced music, plus one matching Canva static post, in 60 minutes."
+   },
+   "ayushi": {
+    "archetype": "The Trilingual UGC Creator",
+    "hook": "She already records trilingual brand UGC, but her Rs 2,000 video rate could clash with this stipend.",
+    "interview_questions": [
+     "Your freelance rate card lists Rs 2,000 per UGC video, while this part-time role pays Rs 5,000 to 8,000 a month across recording, editing, and design. Why does this setup work for you right now, and could your drop-year plans change your availability?",
+     "At TechRelieve you wrote image and video prompts and you list Kling AI, ChatGPT, and Gemini, while editing only in CapCut and Canva. Walk us through one real project from prompt to final export, and tell us what you struggle to pull off without Premiere Pro or DaVinci.",
+     "Your written application answer felt very formal and general, while client feeds need distinct voices. How did you shift tone between beauty or skincare UGC and your posters for Thousand Bakery, and how do you handle 24-hour turnarounds across multiple clients?"
+    ],
+    "test_task": "Complete a 45 to 60 minute paid sprint across two contrasting client niches, a neighborhood bakery and a D2C skincare brand: (1) record on camera and edit in CapCut one 15 to 20 second vertical reel for the skincare brand in English or Hindi with clear captions and one AI-generated visual or clip from Kling AI or Gemini; and (2) design a 3-slide Canva carousel for the bakery with short, natural English post copy written in your own voice without generic filler."
    }
   }
  },
@@ -361,6 +435,11 @@ window.SHORTLIST = {
     "rank": 5,
     "agree": true,
     "note": "ScoopWhoop and Instagram growth exposure is real, but design only, no video and no samples keep her out of the interview group."
+   },
+   "ayushi": {
+    "rank": 1,
+    "agree": false,
+    "note": "Only applicant already recording on-camera brand UGC and editing it with AI video tools, so she best fits the widened video-creating role."
    }
   }
  },
@@ -465,7 +544,36 @@ window.SHORTLIST = {
    "notes": [
     "Dates approximate (page says published 7 and 15 hours ago)"
    ]
+  },
+  "ayushi": {
+   "items": [
+    {
+     "url": "https://drive.google.com/file/d/1EGUNSIXESNfynOs4MzVJHY_K1UaUh-ZM/view",
+     "kind": "drive",
+     "title": "Kixy | Talking-head UGC ad",
+     "caption": "A 34-second vertical ad for an AI shorts tool. She presents to camera with word-by-word captions and cuts to screen recordings of the product. Script, shoot and edit by her.",
+     "account": "Ayushi Saini (Collaborations folder)",
+     "stats": {},
+     "date": "2026-11-21",
+     "image": "assets/media/ayushi/kixy-talking-head.jpg",
+     "strip": "assets/media/ayushi/kixy-talking-head-strip.jpg"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1V5YzL2PdnGHl8tflbbcoyZessvM-kgdZ/view",
+     "kind": "drive",
+     "title": "Tumbler | Product demo reel",
+     "caption": "A 21-second product reel: aesthetic close-ups, feature callouts in text, a short on-camera section and a comment-for-link ending.",
+     "account": "Ayushi Saini (Collaborations folder)",
+     "stats": {},
+     "date": "2026-11-25",
+     "image": "assets/media/ayushi/tumbler-product.jpg",
+     "strip": "assets/media/ayushi/tumbler-product-strip.jpg"
+    }
+   ],
+   "notes": [
+    "Frames taken from the videos in her shared Drive folder"
+   ]
   }
  },
- "builtAt": "2026-12-09T11:20:33.189Z"
+ "builtAt": "2026-12-09T14:28:01.118Z"
 };
